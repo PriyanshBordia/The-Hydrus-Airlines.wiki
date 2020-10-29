@@ -1,4 +1,4 @@
-Welcome to the The-Hydrus-Airlines wiki!
+Welcome to The Hydrus Airlines wiki!
 
 Developed BY: 
 Gaurav Singh Chauhan
